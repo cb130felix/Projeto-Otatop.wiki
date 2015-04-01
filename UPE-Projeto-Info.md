@@ -1,19 +1,17 @@
-### BACHARELADO EM SISTEMAS DE INFORMAÇÃO
-
-### UNIVERSIDADE DE PERNAMBUCO
 
 ## Projeto Otatop
 
-Alunos:
+**BACHARELADO EM SISTEMAS DE INFORMAÇÃO**
+**UNIVERSIDADE DE PERNAMBUCO**
+**Turma**: 5º período
+
+**Alunos:**
 Renan Felix Rodrigues 
 Guto Leoni
 Arthur Flor de Sousa Neto
 Klismman Santos
 
-Turma:  
-5º período
-
-Professor: 
+**Professor**: 
 Wylliams Barbosa Santos
 
 
