@@ -6,10 +6,10 @@
 **Turma**: 5º período
 
 **Alunos:**
-Renan Felix Rodrigues 
-Guto Leoni
-Arthur Flor de Sousa Neto
-Klismman Santos
+Renan Felix Rodrigues, 
+Guto Leoni,
+Arthur Flor de Sousa Neto,
+Klismman Santos.
 
 **Professor**: 
 Wylliams Barbosa Santos
