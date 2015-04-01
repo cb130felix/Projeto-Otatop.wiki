@@ -1,0 +1,35 @@
+# BACHARELADO EM SISTEMAS DE INFORMAÇÃO
+
+# UNIVERSIDADE DE PERNAMBUCO
+
+## Projeto Otatop
+
+Alunos:
+Renan Felix Rodrigues 
+Guto Leoni
+Arthur Flor de Sousa Neto
+Klismman Santos
+
+Turma:  
+5º período
+
+Professor: 
+Wylliams Barbosa Santos
+
+
+Quarta Feira, 1 de abril de 2015.
+
+Sumário
+
+1.	Descrição do Projeto	
+2.	Requisitos	
+2.1.	Requisitos Funcionais	
+2.2.	Requisitos Não-Funcionais	
+3.	Casos de Uso	
+3.1.	Diagrama de Casos de Uso	
+3.2.	Detalhamento dos Casos de Uso	
+
+
+
+
+
