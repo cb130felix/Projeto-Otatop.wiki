@@ -8,7 +8,7 @@
 
 **RF004:** Gerar, para cada script javascript, um código PHP que irá conter códigos SQL para inserção de dados nas tabelas.
 
-### Requisitos Não funcionais:
+### Requisitos não funcionais:
 **RNF001:** O programa gera todos os scripts em até 10 segundos.
 
 **RNF002:** O espaço em disco que o programa requer é de 1 MB.
