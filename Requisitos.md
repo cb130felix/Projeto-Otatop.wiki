@@ -4,7 +4,7 @@
 
 **RF002:** Gerar, a partir do modelo relacional, o script SQL que irá criar todas as tabelas do banco de dados.
 
-**RF003:** RF003: Gerar, para cada tabela do banco de dados, um script javascript para criação dos formulários na página de cadastro.
+**RF003:** Gerar, para cada tabela do banco de dados, um script javascript para criação dos formulários na página de cadastro.
 
 **RF004:** Gerar, para cada script javascript, um código PHP que irá conter códigos SQL para inserção de dados nas tabelas.
 
