@@ -27,7 +27,7 @@ Sumário
 
      2.2. Requisitos Não-Funcionais
 
- 3. Casos de Uso
+3. Casos de uso
 
      3.1. Diagrama de Casos de Uso
 
