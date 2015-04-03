@@ -21,9 +21,9 @@ Sumário
 
 [1. Descrição do Projeto](https://github.com/cb130felix/Projeto-Otatop/wiki/Descri%C3%A7%C3%A3o-do-Projeto)	
 [2. Requisitos](https://github.com/cb130felix/Projeto-Otatop/wiki/Requisitos)	
-2.1. Requisitos Funcionais	
-2.2. Requisitos Não-Funcionais
-3. Casos de Uso	
-3.1. Diagrama de Casos de Uso
-3.2. Detalhamento dos Casos de Uso
+1. 2.1. Requisitos Funcionais	
+1. 2.2. Requisitos Não-Funcionais
+1. 3. Casos de Uso	
+1. 3.1. Diagrama de Casos de Uso
+1. 3.2. Detalhamento dos Casos de Uso
 
