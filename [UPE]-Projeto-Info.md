@@ -7,7 +7,7 @@
 
 **Alunos:**
 Renan Felix Rodrigues, 
-Guto Leoni,
+Guto Leoni Santos,
 Arthur Flor de Sousa Neto,
 Klismman Santos.
 
