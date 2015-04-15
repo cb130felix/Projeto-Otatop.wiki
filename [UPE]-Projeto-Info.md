@@ -21,7 +21,7 @@ Sumário
 
 [1 - Descrição do Projeto](https://github.com/cb130felix/Projeto-Otatop/wiki/Descri%C3%A7%C3%A3o-do-Projeto)  
 
-[2 - Requisitos](https://github.com/cb130felix/Projeto-Otatop/wiki/Requisitos)  
+2 - Requisitos
 [2.1 - Requisitos Funcionais](https://github.com/cb130felix/Projeto-Otatop/wiki/Requisitos-Funcionais)  
 [2.2 - Requisitos Não Funcionais](https://github.com/cb130felix/Projeto-Otatop/wiki/Requisitos-N%C3%A3o-Funcionais)
 
