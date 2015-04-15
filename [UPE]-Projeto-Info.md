@@ -23,7 +23,7 @@ Sumário
 
 [2 - Requisitos](https://github.com/cb130felix/Projeto-Otatop/wiki/Requisitos)  
 [2.1 - Requisitos Funcionais](https://github.com/cb130felix/Projeto-Otatop/wiki/Requisitos-Funcionais)  
-2.2 - Requisitos Não-Funcionais  
+[2.2 - Requisitos Não Funcionais](https://github.com/cb130felix/Projeto-Otatop/wiki/Requisitos-N%C3%A3o-Funcionais)
 
 
 3 - Casos de uso  
