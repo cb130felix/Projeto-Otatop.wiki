@@ -1,6 +1,7 @@
 ### Requisitos funcionais:
 
 **RF001:** Ler modelo Entidade-Relacionamento.
+
 **Descrição:** Ler um arquivo padronizado para carregar informações de um modelo ER proposto. 
 
 **RF002:** Converter modelo E-R para um modelo relacional.
@@ -25,7 +26,7 @@
 **Descrição:** O programa irá gerar um  arquivo  java script que terá funções  que contem um formulário para cada tabela do modelo relacional, exceto as tabelas que representem dados multivalorados. Esses formulários serão inseridos numa tag que contenha o ID igual a form_cad localizado no corpo do HTML. A assinatura das funções criadas seguem um padrão form_cad_NOMEDATABELA. 
 Os fomulários irão conter todos os campos das tabelas, mais as colunas das tabelas de dados mutivalorados. E não irá conter os campos de auto-incremento e os campos referentes às chaves estrangeiras das tabelas multivaloradas.
 
-**RF009:** Gerar página de inserção
+**RF009:** Gerar página de inserção.
 **Descrição:** O programa irá gerar um script php, chamado pelo formulário de inserção na página de cadastro, que irá inserir os dados digitados pelo usuário no banco de dados.
 
 **RF010:** Gerar página de pesquisa.
