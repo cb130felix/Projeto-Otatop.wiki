@@ -48,3 +48,7 @@ Os fomulários irão conter todos os campos das tabelas, mais as colunas das tab
 **RF012:** Gerar Classes e Camadas .
 *  **Descrição:** O programa irá gerar o código php organizado em camadas, são elas: fachada, regras de negócio e persistência. Também irá gerar as classes das entidades e a classe do banco de dados. Todos esses arquivos deverão ter seus métodos organizados de acordo com o sistema CRUD.
 *  **Prioridade:** Essencial.
+
+**RF013** Gerar classes em PHP para cada tabela.
+*  **Descrição:** O programa irá gerar, para cada tabela presente no modelo relacional, uma classe em PHP. Cada coluna da tabela será um atributo da classe, e caso a tabela possua atributos multivalorados, serão adicionados vetores com os mesmos.
+*  **Prioridade:** Essencial.
