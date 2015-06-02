@@ -45,18 +45,14 @@ Os fomulários irão conter todos os campos das tabelas, mais as colunas das tab
 *  **Descrição:** O programa irá gerar um  arquivo  java script que terá funções  que contem um formulário para cada tabela do modelo relacional, exceto as tabelas que representem dados multivalorados. Esses formulários serão inseridos numa tag que contenha o ID igual a form_cad localizado no corpo do HTML. A assinatura das funções criadas seguem um padrão form_cad_NOMEDATABELA.
 *  **Prioridade:** Essencial.
 
-**RF012:** Gerar Classes e Camadas .
-*  **Descrição:** O programa irá gerar o código php organizado em camadas, são elas: fachada, regras de negócio e persistência. Também irá gerar as classes das entidades e a classe do banco de dados. Todos esses arquivos deverão ter seus métodos organizados de acordo com o sistema CRUD.
-*  **Prioridade:** Essencial.
-
-**RF013:** Gerar classes em PHP para cada tabela.
+**RF012:** Gerar classes em PHP para cada tabela.
 *  **Descrição:** O programa irá gerar, para cada tabela presente no modelo relacional, uma classe em PHP. Cada coluna da tabela será um atributo da classe, e caso a tabela possua atributos multivalorados, serão adicionados vetores com os mesmos.
 *  **Prioridade:** Essencial.
 
-**RF014:** Gerar camadas para o programa.
+**RF013:** Gerar camadas para o programa.
 *  **Descrição:** O programa irá gerar as classes das camadas, em PHP, para organizar melhor a arquitetura do programa. Essas camadas são: Fachada, regra de negócio e persistência. Cada camada possui seus métodos específicos e atributos.
 *  **Prioridade:** Essencial.
 
-**RF015:** Gerar classe banco de dados.
+**RF014:** Gerar classe banco de dados.
 *  **Descrição:** O programa irá gerar uma classe que contém todos os métodos para cadastrar, listar, atualizar e deletar dados no banco de dados MySql.
 *  **Prioridade:** Essencial.
