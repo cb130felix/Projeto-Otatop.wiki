@@ -27,7 +27,7 @@ Sumário
 
 
 3 - Casos de uso  
-3.1 - Diagrama de Casos de Uso  
+[3.1 - Diagrama de Casos de Uso](https://github.com/cb130felix/Projeto-Otatop/wiki/Diagrama-de-Casos-de-Uso)  
 3.2 - Detalhamento dos Casos de Uso
 
 [4 - Diagrama de Classes](https://github.com/cb130felix/Projeto-Otatop/wiki/Diagrama-de-Classes)  
